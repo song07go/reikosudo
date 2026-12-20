@@ -1,0 +1,127 @@
+*{margin: 0;padding: 0;text-decoration: none;list-style-type: none;scroll-behavior: smooth;}
+body{font-family: 'Pretendard', sans-serif;color: #292929;background: #fbfaf8;}
+section{width: 100%;padding-top: 96px;}
+.cont0, .cont1, .cont2, .cont3{margin-top: -96px;padding-top: 96px;}
+
+/* 헤더와 네비게이션 */
+header{width: 100%;height: 96px;background: #ffffff;position: fixed;z-index: 1;}
+nav{width: 1272px;height: 96px;margin: auto;position: relative;}
+nav .logo{font-family: 'Montserrat', sans-serif;position: absolute;left: 0;top: 30px;color: #292929;font-size: 30px;letter-spacing: -2.2px;line-height: 36px;}
+nav ul{width: 298px;position: absolute;top: 39px;right: 30px;display: flex;justify-content: space-between;}
+nav ul li a{color: #292929;font-family: 'Pretendard', sans-serif;font-weight: 300;font-size: 20px;line-height: 27px;}
+
+/* 콘텐츠0 : 메인이미지 */
+.cont0{width: 100%;height: 649px;position: relative;}
+.cont0 .background, .cont1 .background{position: absolute;top: 96px;left: 0;width: 100%;overflow: hidden;}
+.cont0 .background{height: 649px;}
+.cont0 .s1, .cont1 .image{position: absolute;top: 0;left: 50%;height: 100%;background-position: center;background-size: cover;background-repeat: no-repeat;}
+.cont0 .s1{right: -253px;transform: translateX(-253px);background-image: url('img/ReikoSudo.png');}
+.wrap{width: 1440px;height: 100%;margin: auto;position: relative;overflow: hidden;}
+.cont0 .tit01{position: absolute;top: 240px;left: 115px;font-family: 'Montserrat', sans-serif;font-size: 90px;line-height: 94px;letter-spacing: -3.6px;}
+.cont0 .tit01 span{font-size: 85px;line-height: 94px;}
+.cont0 .tit02{position: absolute;top: 354px;left: 286px;font-weight: 200;font-size: 26px;line-height: 56px;letter-spacing: -0.6px;}
+.dots{position: absolute;font-family: 'Noto Sans KR', sans-serif;font-size: 26px;line-height: 39px;letter-spacing: -0.2px;}
+.cont0 .dots{top: 378px;left: 235px;transform: rotate(90deg);transform-origin: 0 0;}
+
+/* 콘텐츠1 : 스도 레이코 소개 */
+.cont1{width: 100%;height: 1155px;position: relative;}
+.cont1 .background{height: 1155px;}
+.cont1 .image{right: -19px;transform: translateX(-19px);background-image: url('img/fig-textile.png');}
+.cont1 .wrap .txt1, .cont1 .wrap .txt2, .cont1 .wrap .txt3, .cont1 .wrap .dots, .cont1 .wrap ul{position: absolute;left: 84px;}
+.cont1 .wrap .txt1{top: 82px;font-family: 'Montserrat', sans-serif;font-size: 54px;line-height: 54px;letter-spacing: -3.6px;}
+.cont1 .wrap .txt2{top: 144px;font-size: 30px;line-height: 39px;letter-spacing: -0.2px;}
+.cont1 .wrap .txt3{top: 238px;width: 725px;font-weight: 200;font-size: 26px;line-height: 35px;letter-spacing: -0.2px;}
+.cont1 .wrap .dots{top: 713px;}
+.cont1 .wrap ul{top: 876px;}
+.cont1 .wrap ul li{height: 54px;display: flex;font-weight: 200;font-size: 23px;line-height: 34px;}
+.cont1 .wrap ul li span{width: 108px;padding-top: 2px;font-family: 'Montserrat', sans-serif;font-weight: 400;font-size: 24px;}
+
+/* 콘텐츠2 : 스도 레이코가 디자인한 작품 5개 */
+.prod1, .prod2, .prod3, .prod4, .prod5{width: 100%;height: 900px;position: relative;background-position: center;background-size: cover;background-repeat: no-repeat;}
+.cont2 .prod1{background-image: url('img/Origami Pleats2.jpg');}
+.cont2 .prod3{background-image: url('img/Amate (Mexican Bark Paper)1.jpg');}
+.cont2 .prod5{background-image: url('img/Sōun (Stratus)3.jpg');}
+
+.cont2 .wash{position: absolute;top: 0;left: 0;width: 100%;height: 100%;}
+.cont2 .prod1 .wash{background: linear-gradient(to bottom, #fdfdfcc2, #fbfaf899 88%);}
+.cont2 .prod3 .wash{background: #fbfaf833;}
+.cont2 .prod5 .wash{background: #fbfaf899;}
+
+.p_wrap{width: 1440px;height: 900px;margin: auto;position: relative;overflow: hidden;}
+.cont2 .p_wrap img{position: absolute;object-fit: cover;}
+.cont2 .prod1 .p_wrap .photo1{top: 86px;left: 624px;width: 732px;height: 728px;}
+.cont2 .prod1 .p_wrap .photo2{top: 376px;left: 84px;width: 516px;height: 202px;}
+.cont2 .prod1 .p_wrap .photo3{top: 602px;left: 84px;width: 516px;height: 212px;}
+.cont2 .prod2 .p_wrap .photo1{top: 110px;left: 462px;width: 894px;height: 452px;}
+.cont2 .prod2 .p_wrap .photo2{top: 586px;left: 840px;width: 516px;height: 204px;}
+.cont2 .prod2 .p_wrap .photo3{top: 586px;left: 408px;width: 408px;height: 204px;}
+.cont2 .prod3 .p_wrap .photo1{top: 130px;left: 84px;width: 688px;height: 640px;}
+.cont2 .prod3 .p_wrap .photo2{top: 420px;left: 840px;width: 516px;height: 156px;}
+.cont2 .prod3 .p_wrap .photo3{top: 600px;left: 948px;width: 408px;height: 170px;}
+.cont2 .prod4 .p_wrap .photo1{top: 62px;left: 516px;width: 408px;height: 776px;}
+.cont2 .prod4 .p_wrap .photo2{top: 493px;left: 84px;width: 408px;height: 345px;}
+.cont2 .prod4 .p_wrap .photo3{top: 211px;left: 948px;width: 408px;height: 512px;}
+.cont2 .prod5 .p_wrap .photo1{top: 396px;left: 84px;width: 1272px;height: 402px;}
+.cont2 .prod5 .p_wrap .photo2{top: 102px;left: 732px;width: 300px;height: 270px;}
+.cont2 .prod5 .p_wrap .photo3{top: 102px;left: 1056px;width: 300px;height: 270px;}
+
+.cont2 .p_wrap ul{position: absolute;left: 84px;}
+.cont2 .prod1 .p_wrap ul{top: 132px;}
+.cont2 .prod2 .p_wrap ul{top: 159px;}
+.cont2 .prod3 .p_wrap ul{top: 130px;left: 840px;color: #fbfaf8;}
+.cont2 .prod4 .p_wrap ul{top: 132px;}
+.cont2 .prod5 .p_wrap ul{top: 149px;}
+
+.l_txt1{font-family: 'Montserrat', sans-serif;font-weight: 300;font-size: 49px;line-height: 53px;letter-spacing: -1px;}
+.l_txt2, .l_txt3{font-weight: 300;font-size: 25px;line-height: 30px;letter-spacing: -0.2px;}
+.l_txt3{font-size: 24px;font-weight: 200;}
+.cont2 .prod1 .l_txt1{line-height: 49px;padding-bottom: 34px;}
+.cont2 .prod2 .l_txt1{padding-bottom: 41px;}
+.cont2 .prod3 .l_txt1{padding-bottom: 37px;}
+.cont2 .prod4 .l_txt1{padding-bottom: 34px;}
+.cont2 .prod5 .l_txt1{line-height: 49px;padding-bottom: 34px;}
+
+/* 콘텐츠3 : 디자인 철학 */
+.cont3{width: 100%;height: 500px;}
+.cont3 .gd_tit{padding-top: 144px;text-align: center;font-weight: 300;font-size: 39px;line-height: 53px;letter-spacing: -0.6px;}
+.cont3 .wrap{width: 100%;background: #f0ede9;}
+.cont3 .wrap ul{position: absolute;top: 309px;left: 50%;transform: translateX(-328px);font-weight: 200;font-size: 23px;line-height: 27px;display: flex;}
+.cont3 .wrap ul .txt1{width: 270px;}
+.cont3 .wrap ul .txt2{width: 265px;}
+
+/* 하단 Footer */
+footer{width: 100%;height: 500px;background: #95492b;background-image: url('img/fig-footer.jpg');background-position: center;background-size: cover;background-repeat: no-repeat;}
+footer .logo{font-family: 'Montserrat', sans-serif;position: absolute;top: 398px;left: 84px;color: #fafafa;font-size: 44px;line-height: 54px;letter-spacing: 0.2px;}
+footer .line{position: absolute;top: 440px;left: 377px;width: 967px;border-top: 2px solid #fafafa;}
+
+/* 글꼴 */
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXp-p7K4KLg.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw5aXp-p7K4KLg.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
